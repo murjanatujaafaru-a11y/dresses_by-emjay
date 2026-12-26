@@ -48,7 +48,7 @@ with st.expander("➕ Record a New Sale", expanded=True):
                 [
                     "Umbrella Boubou",
                     "Abaya",
-                    "Kaftan",
+                    "material lace",
                     "Marble throwover",
                     "Couscous Edit",
                     "Bespoke / Custom",
